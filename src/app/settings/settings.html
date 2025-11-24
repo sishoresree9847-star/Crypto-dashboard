@@ -1,0 +1,318 @@
+<body>
+  <div class="layout">
+    <app-navbar></app-navbar>
+
+    <main class="page">
+      <div class="settings-wrapper">
+        <!-- Page header -->
+        <header class="settings-header">
+          <div>
+            <h1>Settings</h1>
+            <p >Manage your account preferences and security</p>
+          </div>
+        </header>
+
+        <!-- PROFILE SETTINGS -->
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <img src="https://img.icons8.com/?size=30&id=99268&format=png" alt="">
+            </div>
+            <h2 class="card-title">Profile Settings</h2>
+          </div>
+
+          <div class="profile-sec">
+            <!-- Left column -->
+            <div class="card-body">
+              <div class="grid-col grid-two">
+                <div class="field">
+                  <label for="firstname" class="label"><strong>First Name</strong></label>
+                  <input
+                    id="firstname"
+                    name="firstname"
+                    type="text"
+                    placeholder="eg: Mark"
+                    class="input input-outline"
+                  />
+                </div>
+
+                <div class="field">
+                  <label for="username" class="label"><strong>Username</strong></label>
+                  <input
+                    id="username"
+                    name="username"
+                    type="text"
+                    placeholder="@johndoe"
+                    class="input input-outline"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="email" class="label"><strong>Email Address</strong></label>
+                <div class="relative">
+                  <img src="https://img.icons8.com/?size=100&id=59835&format=png&color=000000" alt="">
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="john.doe@example.com"
+                    class="input input-icon"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Right column -->
+            <div class="card-body">
+              <div class="grid-col grid-two">
+                <div class="field">
+                  <label for="lastname" class="label"><strong>Last Name</strong></label>
+                  <input
+                    id="lastname"
+                    name="lastname"
+                    type="text"
+                    placeholder="eg: Antony"
+                    class="input input-outline"
+                  />
+                </div>
+
+                <div class="field">
+                  <label for="contact" class="label"><strong>Contact</strong></label>
+                  <input
+                    id="contact"
+                    name="contact"
+                    type="text"
+                    placeholder="+91-"
+                    class="input input-outline"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="country" class="label"><strong>Country</strong></label>
+                <div class="relative relative-simple">
+                  <input
+                    id="country"
+                    name="country"
+                    type="text"
+                    placeholder="India"
+                    class="input"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECURITY SETTINGS -->
+        <div class="card">
+          <div class="card-head">
+            <div class="icon-box icon-emerald">
+              <img src="https://img.icons8.com/?size=100&id=85161&format=png&color=000000" alt="">
+            </div>
+            <h2 class="card-title">Security Settings</h2>
+          </div>
+
+          <div class="card-body">
+            <div class="field">
+              <div class="password-row">
+                <div class="password-group">
+                  <label for="currentPassword" class="label"><strong>Current Password</strong></label>
+                  <div class="relative">
+                    <img src="https://img.icons8.com/?size=100&id=85161&format=png&color=000000" alt="">
+                    <input
+                      id="currentPassword"
+                      name="currentPassword"
+                      type="password"
+                      placeholder="Enter current password"
+                      class="input input-icon"
+                    />
+                  </div>
+                </div>
+
+                <div class="password-group">
+                  <label for="newPassword" class="label"><strong>New Password</strong></label>
+                  <div class="relative">
+                    <img src="https://img.icons8.com/?size=100&id=85161&format=png&color=000000" alt="">
+                    <input
+                      id="newPassword"
+                      name="newPassword"
+                      type="password"
+                      placeholder="Enter new password"
+                      class="input input-icon"
+                    />
+                  </div>
+                </div>
+
+                <div class="password-group">
+                  <label for="confirmPassword" class="label"><strong>Confirm Password</strong></label>
+                  <div class="relative">
+                    <img src="https://img.icons8.com/?size=100&id=85161&format=png&color=000000" alt="">
+                    <input
+                      id="confirmPassword"
+                      name="confirmPassword"
+                      type="password"
+                      placeholder="Re-enter new password"
+                      class="input input-icon"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <br>
+
+            <div class="two-factor">
+              <div class="two-factor-left">
+                <div class="badge">
+                  <img src="https://img.icons8.com/?size=100&id=86872&format=png&color=000000" alt="">
+                </div>
+                <div class="two-factor-text">
+                  <p class="label-strong">Two-Factor Authentication</p>
+                  <p class="muted">Add an extra layer of security</p>
+                </div>
+              </div>
+
+              <div class="two-factor-action">
+                <button id="toggle2FA" class="toggle toggle-on" type="button">
+                  <span class="knob" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- NOTIFICATION PREFERENCES -->
+        <div class="card">
+          <div class="card-head">
+            <div class="icon-box icon-amber">
+              <img src="https://img.icons8.com/?size=100&id=83193&format=png&color=000000" alt="">
+            </div>
+            <h2 class="card-title">Notification Preferences</h2>
+          </div>
+
+          <div class="card-body">
+            <div class="pref">
+              <div>
+                <p class="label-strong">Email Notifications</p>
+                <p class="muted">Receive updates via email</p>
+              </div>
+              <div>
+                <button id="toggleEmail" class="toggle toggle-on" type="button">
+                  <span class="knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="pref">
+              <div>
+                <p class="label-strong">Push Notifications</p>
+                <p class="muted">Get real-time alerts on your device</p>
+              </div>
+              <div>
+                <button id="togglePush" class="toggle" type="button">
+                  <span class="knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="pref">
+              <div>
+                <p class="label-strong">Trade Alerts</p>
+                <p class="muted">Notify me about significant market changes</p>
+              </div>
+              <div>
+                <button id="toggleTrade" class="toggle toggle-on" type="button">
+                  <span class="knob"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONNECTED WALLETS -->
+        <div class="card">
+          <div class="card-head">
+            <div class="icon-box icon-violet">
+              <img src="https://img.icons8.com/?size=30&id=60025&format=png" alt="">
+            </div>
+            <h2 class="card-title">Connected Wallets</h2>
+          </div>
+
+          <div class="card-body">
+            <div class="wallet">
+              <div class="wallet-left">
+                <div class="wallet-logo metamask">M</div>
+                <div>
+                  <p class="label-strong">MetaMask</p>
+                  <p class="muted">0x742d...4e8a</p>
+                </div>
+              </div>
+              <div><span class="status connected">Connected</span></div>
+            </div>
+
+            <div class="wallet">
+              <div class="wallet-left">
+                <div class="wallet-logo walletconnect">W</div>
+                <div>
+                  <p class="label-strong">WalletConnect</p>
+                  <p class="muted">Not connected</p>
+                </div>
+              </div>
+              <div><button class="btn-primary">Connect</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- APP PREFERENCES -->
+        <div class="card">
+          <div class="card-head">
+            <div class="icon-box icon-pink">
+              <img src="https://img.icons8.com/?size=100&id=86872&format=png&color=000000" alt="">
+            </div>
+            <h2 class="card-title">App Preferences</h2>
+          </div>
+
+          <div class="card-body">
+            <div class="pref muted-bg">
+              <div>
+                <p class="label-strong">Dark Mode</p>
+                <p class="muted">Switch to dark theme</p>
+              </div>
+              <div>
+                <button id="toggleDark" class="toggle" type="button">
+                  <span class="knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="language" class="label">Language</label>
+              <div class="relative">
+                <img src="https://img.icons8.com/?size=100&id=85142&format=png&color=000000" alt="">
+                <select id="language" name="language" class="input input-icon select">
+                  <option value="english">English</option>
+                  <option value="spanish">Spanish</option>
+                  <option value="french">French</option>
+                  <option value="german">German</option>
+                  <option value="chinese">Chinese</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACTIONS -->
+        <div class="actions">
+          <button class="btn-cancel">Cancel</button>
+          <button id="saveBtn" class="btn-save">Save Changes</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>

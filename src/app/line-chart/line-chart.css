@@ -1,0 +1,9 @@
+.title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+canvas {
+ width: 40rem !important;
+}

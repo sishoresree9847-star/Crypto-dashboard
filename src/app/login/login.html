@@ -1,0 +1,77 @@
+<body>
+  <div>
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+  </div>
+
+  <div class="container">
+    <div style="justify-items: center;">
+      <div class="profile-square">
+        <img
+          src="https://i.pinimg.com/736x/6d/0f/fb/6d0ffbbc7e32aea7692940916bd4fbaa.jpg"
+          alt="Profile"
+        />
+      </div>
+      <br />
+      <div class="heading">Sign In</div>
+    </div>
+
+    <!-- 🔹 Use (submit) to call TS method and prevent reload -->
+    <form
+      class="form"
+      (submit)="home(emailInput.value, passwordInput.value, $event)"
+    >
+      <input
+        placeholder="E-mail"
+        id="email"
+        name="email"
+        type="email"
+        class="input"
+        required
+        #emailInput
+      />
+      <input
+        placeholder="Password"
+        id="password"
+        name="password"
+        type="password"
+        class="input"
+        required
+        #passwordInput
+      />
+      <span class="forgot-password"><a href="#">Forgot Password ?</a></span>
+      <input value="Sign In" type="submit" class="login-button" />
+    </form>
+
+    <div class="social-account-container">
+      <span class="title">Or Sign in with</span>
+      <div class="social-accounts">
+        <button class="social-button google">
+          <img
+            class="svg-icon"
+            src="https://img.icons8.com/?size=100&id=17949&format=png&color=000000"
+            alt=""
+          />
+        </button>
+        <button class="social-button apple">
+          <img
+            class="svg-icon"
+            src="https://img.icons8.com/?size=100&id=85906&format=png&color=000000"
+            alt=""
+          />
+        </button>
+        <button class="social-button twitter">
+          <img
+            class="svg-icon"
+            src="https://img.icons8.com/?size=100&id=xWVjuc9hryql&format=png&color=000000"
+            alt=""
+          />
+        </button>
+      </div>
+    </div>
+
+    <span class="agreement"
+      ><a href="#">Learn user licence agreement</a></span
+    >
+  </div>
+</body>

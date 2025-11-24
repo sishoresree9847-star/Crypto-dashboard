@@ -1,0 +1,360 @@
+<body>    
+<div class="full">
+    <div>
+        <app-navbar style="height: auto;"></app-navbar>
+    </div>
+
+
+
+
+
+  <div class="container">
+
+    <header class="header">
+      My Wallet
+      <p>Manage your crypto assets</p>
+    </header>
+
+    <section class="balance-card" aria-label="Total balance">
+      <div class="balance-header">
+        <div class="balance-info">
+          <p>Total Balance</p>
+          <div class="balance-amount">
+            <h2>$30,503.50</h2>
+
+            <div class="balance-badge">
+              
+              <img src="https://hexmos.com/freedevtools/svg_icons/trending/trending-up-lucide.svg" alt="">
+              <span>+12.5%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="currency-icon" aria-hidden="true">
+          <div class="currency-icon-circle">₿</div>
+        </div>
+      </div>
+
+      <div class="actions-row" role="group" aria-label="Balance actions">
+        <button class="btn btn-primary">Deposit</button>
+        <button class="btn btn-secondary">Withdrwal</button>
+      </div>
+    </section>
+
+    <section class="quick-actions">
+      <h3 class="section-title">Quick Actions</h3>
+
+      <div class="actions-grid">
+        <div class="action-card">
+          <div class="action-icon" style="background:linear-gradient(135deg,#60a5fa 0%,#3b82f6 100%);">S</div>
+          <p>Send</p>
+        </div>
+
+        <div class="action-card">
+          <div class="action-icon" style="background:linear-gradient(135deg,#4ade80 0%,#22c55e 100%);">R</div>
+          <p>Receive</p>
+        </div>
+
+        <div class="action-card">
+          <div class="action-icon" style="background:linear-gradient(135deg,#a78bfa 0%,#8b5cf6 100%);">Swap</div>
+          <p>Swap</p>
+        </div>
+
+        <div class="action-card">
+          <div class="action-icon" style="background:linear-gradient(135deg,#f472b6 0%,#ec4899 100%);">B</div>
+          <p>Buy Crypto</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <main class="content-grid"> -->
+<!-- 
+      <section>
+        <h3 class="section-title">Recent Transactions</h3>
+        <div class="card-list">
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#f97316">B</div>
+                <div class="card-info">
+                  <h4>Received BTC</h4>
+                  <p>Nov 21, 2025 • 10:32 AM</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount positive">+0.0524</div>
+                <div class="card-fiat">+$2,847.50</div>
+                <span class="status-badge status-success">Success</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#a855f7">E</div>
+                <div class="card-info">
+                  <h4>Sent ETH</h4>
+                  <p>Nov 20, 2025 • 3:15 PM</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount negative">-1.2500</div>
+                <div class="card-fiat">-$3,125.00</div>
+                <span class="status-badge status-success">Success</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#22c55e">U</div>
+                <div class="card-info">
+                  <h4>Swap Completed USDT</h4>
+                  <p>Nov 19, 2025 • 11:20 AM</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount positive">+500.00</div>
+                <div class="card-fiat">$500.00</div>
+                <span class="status-badge status-success">Success</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#6366f1">S</div>
+                <div class="card-info">
+                  <h4>Received SOL</h4>
+                  <p>Nov 18, 2025 • 9:45 AM</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount positive">+15.50</div>
+                <div class="card-fiat">+$1,240.00</div>
+                <span class="status-badge status-pending">Pending</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section> -->
+
+      <section>
+        <h3 class="section-title">My Assets</h3>
+        <div class="card-list">
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#f97316">B</div>
+                <div class="card-info">
+                  <h4>BTC</h4>
+                  <p>Bitcoin</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount">0.2847</div>
+                <div class="card-fiat">$15,482.50</div>
+                <div class="change-badge">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=87702&format=png&color=40C057" alt="">
+                <span class="positive">+5.24%</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#a855f7">E</div>
+                <div class="card-info">
+                  <h4>ETH</h4>
+                  <p>Ethereum</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount">3.5820</div>
+                <div class="card-fiat">$8,955.00</div>
+                <div class="change-badge">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=87702&format=png&color=40C057" alt="">
+                  <span class="positive">+2.15%</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#22c55e">U</div>
+                <div class="card-info">
+                  <h4>USDT</h4>
+                  <p>Tether</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount">2,450.00</div>
+                <div class="card-fiat">$2,450.00</div>
+                <div class="change-badge">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=87702&format=png&color=40C057" alt="">
+                  <span class="positive">+0.02%</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-content">
+              <div class="card-left">
+                <div class="token-icon" style="background:#6366f1">S</div>
+                <div class="card-info">
+                  <h4>SOL</h4>
+                  <p>Solana</p>
+                </div>
+              </div>
+              <div class="card-right">
+                <div class="card-amount">45.20</div>
+                <div class="card-fiat">$3,616.00</div>
+                <div class="change-badge">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=86293&format=png&color=FA5252" alt="">
+                  <span class="negative">-1.85%</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+    <!-- </main> -->
+
+  </div>
+
+ <div class="container1">
+
+      <!-- Header -->
+      <header class="header">
+        <div class="header-left">
+          <h1 class="title"> 
+            Recent Transactions</h1>
+          <p> 
+            Your latest crypto activities</p>
+        </div> 
+      </header>
+
+      <!-- Transactions list -->
+      <section class="transactions">
+
+        <!-- Transaction item (1) -->
+        <article class="tx-card" style=" --delay:0s;">
+          <div class="tx-left">
+            <div class="token"  style="background:#F7931A">₿</div>
+            <div class="tx-meta">
+              <div class="tx-title">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=99771&format=png&color=40C057" alt="">
+                <strong>Received BTC</strong>
+              </div>
+              <time class="tx-time">Nov 21, 2025 <br>• 10:32 AM</time>
+            </div>
+          </div>
+
+          <div class="tx-right">
+            <div class="tx-amount positive">+0.0524 BTC</div>
+            <div class="tx-fiat">+$2,847.50</div>
+            <span class="status success">Success</span>
+          </div>
+        </article>
+
+        <!-- Transaction item (2) -->
+        <article class="tx-card" style=" --delay:0.08s;">
+          <div class="tx-left">
+            <div class="token" style="background:#627EEA">Ξ</div>
+            <div class="tx-meta">
+                <div class="tx-title">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=85018&format=png&color=FA5252" alt="">
+                <strong>Sent ETH</strong>
+              </div>
+              <time class="tx-time">Nov 21, 2025 <br>• 09:15 AM</time>
+            </div>
+          </div>
+
+          <div>
+            <div class="tx-amount negative">-1.2500 ETH</div>
+            <div class="tx-fiat">-$4,125.00</div>
+            <span class="status success">Success</span>
+          </div>
+        </article>
+
+        <!-- Transaction item (3) -->
+        <article class="tx-card" style=" --delay:0.16s;">
+          <div class="tx-left">
+            <div class="token" style="background:#26A17B">₮</div>
+            <div class="tx-meta">
+              <div class="tx-title">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=94604&format=png&color=40C057" alt="">
+                <strong>Swap Completed</strong>
+              </div>
+              <time class="tx-time">Nov 20, 2025 <br>• 08:47 PM</time>
+            </div>
+          </div>
+
+          <div>
+            <div class="tx-amount positive">+500.00 USDT</div>
+            <div class="tx-fiat">+$500.00</div>
+            <span class="status pending">Pending</span>
+          </div>
+        </article>
+
+        <!-- Transaction item (4) -->
+        <article class="tx-card" style=" --delay:0.24s;">
+          <div class="tx-left">
+            <div class="token" style="background:#14F195">◎</div>
+            <div class="tx-meta">
+              <div class="tx-title">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=99771&format=png&color=40C057" alt="">
+                <strong>Received SOL</strong>
+              </div>
+              <time class="tx-time">Nov 20, 2025 <br>• 03:22 PM</time>
+            </div>
+          </div>
+
+          <div>
+            <div class="tx-amount positive">+15.7800 SOL</div>
+            <div class="tx-fiat">+$3,472.20</div>
+            <span class="status success">Success</span>
+          </div>
+        </article>
+
+        <!-- Transaction item (5) -->
+        <article class="tx-card" style=" --delay:0.32s;">
+          <div class="tx-left">
+            <div class="token" style="background:#F7931A">₿</div>
+            <div class="tx-meta">
+              <div class="tx-title">
+                <img class="img5" src="https://img.icons8.com/?size=100&id=85018&format=png&color=FA5252" alt="">
+                <strong>Sent BTC</strong>
+              </div>
+              <time class="tx-time">Nov 19, 2025 <br>• 11:05 AM</time>
+            </div>
+          </div>
+
+          <div>
+            <div class="tx-amount negative">-0.0125 BTC</div>
+            <div class="tx-fiat">-$679.38</div>
+            <span class="status failed">Failed</span>
+          </div>
+        </article>
+
+      </section>
+
+     
+
+    </div>
+
+</div>
+</body>
